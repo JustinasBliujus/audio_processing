@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Waveform Viewer with Marker & Segment</title>
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<h2>Waveform Viewer</h2>
+
+<section>
+  <h3>Load WAV File</h3>
+  <input type="file" id="fileupload" accept="audio/*">
+  <div id="fileInfo">Upload a file to see details</div>
+  <div id="canvasContainer"></div>
+</section>
+
+<section>
+  <h3>Marker Info</h3>
+  <div id="info">Click on any waveform to see amplitude info at that point.</div>
+</section>
+
+<section>
+  <h3>Place Marker</h3>
+  <label>
+    Time: 
+    <input type="number" id="markerTimeInput" step="any">
+  </label>
+  <label>
+    Unit: 
+    <select id="markerUnit">
+      <option value="s">s</option>
+      <option value="ms">ms</option>
+      <option value="min">min</option>
+    </select>
+  </label>
+  <button id="placeMarker">Place Marker</button>
+</section>
+
+<section>
+  <h3>Segment</h3>
+  <label>
+    Start: 
+    <input type="number" id="segmentStart" step="any">
+  </label>
+  <label>
+    Unit: 
+    <select id="startUnit">
+      <option value="s">s</option>
+      <option value="ms">ms</option>
+      <option value="min">min</option>
+    </select>
+  </label>
+  <label>
+    End: 
+    <input type="number" id="segmentEnd" step="any">
+  </label>
+  <label>
+    Unit: 
+    <select id="endUnit">
+      <option value="s">s</option>
+      <option value="ms">ms</option>
+      <option value="min">min</option>
+    </select>
+  </label>
+  <button id="showSegment">Show Segment</button>
+  <div id="segmentContainer"></div>
+</section>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

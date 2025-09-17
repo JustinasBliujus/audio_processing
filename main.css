@@ -1,0 +1,44 @@
+/* Canvas styling */
+canvas {
+    border: 1px solid #000;
+    margin-bottom: 20px;
+    cursor: crosshair; 
+    display: block;    
+    background-color: #f9f9f9; 
+}
+
+input, select, button {
+    margin: 5px;
+    padding: 5px 8px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#info {
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
+    line-height: 1.4;
+    color: #333;
+}
+
+#segmentContainer {
+    margin-top: 20px;
+}
+
+#canvasContainer {
+    margin-bottom: 20px;
+}
